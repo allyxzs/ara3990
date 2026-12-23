@@ -1,0 +1,10 @@
+name: ara3990
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Family Wealth Planner — financial planner for family wealth & inheritance with adjustable goals, deadlines and priorities (ARA 3990, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3990:
+    main: src/main.cr
